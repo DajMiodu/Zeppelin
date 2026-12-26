@@ -405,7 +405,7 @@ connect().then(async () => {
 
   client.once("clientReady", () => {
     startUptimeCounter();
-    client.editStatus("idle");
+    client.user?.setStatus("idle");
   });
 
   client.rest.on(RESTEvents.RateLimited, (data) => {
