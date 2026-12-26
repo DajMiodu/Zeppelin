@@ -405,6 +405,7 @@ connect().then(async () => {
 
   client.once("clientReady", () => {
     startUptimeCounter();
+    bot.editStatus("idle");
   });
 
   client.rest.on(RESTEvents.RateLimited, (data) => {
